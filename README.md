@@ -7,6 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-FFD400?style=for-the-badge&logo=python&logoColor=black&labelColor=111111)](https://www.python.org/downloads/)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-FFD400?style=for-the-badge&logo=windows&logoColor=black&labelColor=111111)](#-requirements)
 [![Project Archive](https://img.shields.io/badge/Project-Archive-FFD400?style=for-the-badge&labelColor=111111)](https://projectarchivie.netlify.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-FFD400?style=for-the-badge&labelColor=111111)](LICENSE)
 
 ![Last commit](https://img.shields.io/github/last-commit/project-archivie/sniffer-bot?style=flat-square&color=FFD400&labelColor=111111)
 ![Send2Trash](https://img.shields.io/badge/Send2Trash-1.8%2B-FFD400?style=flat-square&labelColor=111111)
@@ -71,6 +72,6 @@ The libraries in `requirements.txt` are installed for you on first start.
 
 Made by **[Project Archive](https://projectarchivie.netlify.app)** · *my push, your run*
 
-If you download and modify this project, giving credit to the original source is **required**.
+Released under the [MIT License](LICENSE). If you download and modify this project, giving credit to the original source is **required**.
 
 </div>
