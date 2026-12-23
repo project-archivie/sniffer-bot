@@ -9,7 +9,6 @@
 [![Project Archive](https://img.shields.io/badge/Project-Archive-FFD400?style=for-the-badge&labelColor=111111)](https://projectarchivie.netlify.app)
 
 ![Last commit](https://img.shields.io/github/last-commit/project-archivie/sniffer-bot?style=flat-square&color=FFD400&labelColor=111111)
-![Repo size](https://img.shields.io/github/repo-size/project-archivie/sniffer-bot?style=flat-square&color=FFD400&labelColor=111111)
 ![Send2Trash](https://img.shields.io/badge/Send2Trash-1.8%2B-FFD400?style=flat-square&labelColor=111111)
 ![winotify](https://img.shields.io/badge/winotify-1.1%2B-FFD400?style=flat-square&labelColor=111111)
 
